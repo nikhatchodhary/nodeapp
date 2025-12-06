@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <style>
+    body { text-align: center; font-family: Arial; }
+    form {
+      border: 2px solid grey;
+      display: inline-block;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+    #formBtn {
+      color: white;
+      background: cornflowerblue;
+      border: none;
+      border-radius: 4px;
+      padding: 10px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    input { padding: 10px; margin: 5px; width: 200px; }
+  </style>
+</head>
+<body>
+  <h1>Hi User, Welcome to our App!</h1>
+  <p>You can sign up to access notifications.</p>
+
+  <form action="/signup" method="POST">
+    <input name="email" placeholder="Email" /><br>
+    <input name="username" placeholder="Username" /><br>
+    <input type="password" name="password" placeholder="Password" /><br>
+    <button id="formBtn" type="submit">Sign Up</button>
+  </form>
+</body>
+</html>
